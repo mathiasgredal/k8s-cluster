@@ -1,0 +1,22 @@
+# Local .terraform directories
+**/.terraform/*
+
+# Ignore variables files
+*.auto.tfvars
+
+# Ignore override files
+*.tfoverride
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Ignore terraform state
+terraform.tfstate
+terraform.tfstate.backup
+
+# Ignore terraform lock file
+.terraform.lock.hcl
+
+# Environment
+.env
